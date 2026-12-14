@@ -1,0 +1,4 @@
+pillow>=10.1          # frames
+# Optional:
+# anthropic           # only for --engine api
+# kokoro-onnx         # the voice (also needs the model files, see README)

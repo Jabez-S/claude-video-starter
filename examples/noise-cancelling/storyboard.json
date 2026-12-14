@@ -1,0 +1,20 @@
+{
+  "scenes": [
+    {"beat": 1, "kind": "title", "heading": "Fighting noise with noise", "subheading": "How ANC really works", "value": "", "label": "", "items": [], "quote": "", "quote_by": "", "emphasis": ["more noise"], "mood": "curious",
+     "narration": "Your headphones beat a jet engine by making more noise, not less."},
+    {"beat": 2, "kind": "title", "heading": "Always listening", "subheading": "A microphone on every ear cup", "value": "", "label": "", "items": [], "quote": "", "quote_by": "", "emphasis": ["microphones"], "mood": "calm",
+     "narration": "Tiny microphones on each ear cup listen to the world around you, all the time."},
+    {"beat": 3, "kind": "stat", "heading": "The anti-noise trick", "subheading": "", "value": "180°", "label": "the copied wave, flipped", "items": [], "quote": "", "quote_by": "", "emphasis": ["flips"], "mood": "curious",
+     "narration": "A chip copies that sound wave and flips it upside down, 180° out of step."},
+    {"beat": 4, "kind": "compare", "heading": "Two waves meet", "subheading": "", "value": "", "label": "", "items": ["Noise: peak", "Anti-noise: trough"], "quote": "", "quote_by": "", "emphasis": ["cancel"], "mood": "hopeful",
+     "narration": "When the two waves meet, every peak lands on a trough, and they cancel out."},
+    {"beat": 5, "kind": "list", "heading": "Best at the hum", "subheading": "", "value": "", "label": "", "items": ["Engine hum", "Air conditioning", "Train rumble"], "quote": "", "quote_by": "", "emphasis": ["low", "steady"], "mood": "calm",
+     "narration": "It works best on low, steady sounds: engine hum, air conditioning, train rumble."},
+    {"beat": 6, "kind": "compare", "heading": "Where it struggles", "subheading": "", "value": "", "label": "", "items": ["Steady hum: cancelled", "Sudden clatter: blocked by the seal"], "quote": "", "quote_by": "", "emphasis": ["too fast"], "mood": "serious",
+     "narration": "Voices and sudden clatter change too fast, so the ear cups' seal has to block them instead."},
+    {"beat": 7, "kind": "stat", "heading": "Older than you think", "subheading": "", "value": "1936", "label": "Paul Lueg's patent", "items": [], "quote": "", "quote_by": "", "emphasis": ["1936"], "mood": "shocked",
+     "narration": "And the idea is old. Paul Lueg patented it back in 1936."},
+    {"beat": 8, "kind": "outro", "heading": "Is perfect quiet worth that strange feeling?", "subheading": "", "value": "", "label": "", "items": ["Worth it", "Too weird"], "quote": "", "quote_by": "", "emphasis": ["pressure"], "mood": "curious",
+     "narration": "Some people say strong noise cancelling feels like pressure in their ears. So is perfect quiet worth that strange feeling?"}
+  ]
+}

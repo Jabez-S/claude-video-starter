@@ -1,0 +1,18 @@
+# generated
+out/
+**/frames/
+**/audio/
+**/clips/
+*.mp4
+
+# voice model files (large; download them, see README)
+models/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# secrets
+.env

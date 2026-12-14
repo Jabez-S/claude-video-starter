@@ -1,0 +1,17 @@
+{
+  "title": "How Noise-Cancelling Headphones Erase Sound With Sound",
+  "description": "Noise-cancelling headphones fight noise by making more of it. Here is how anti-noise works, what it can and cannot block, and why the idea is almost 90 years old.",
+  "tags": ["noise cancelling headphones", "how ANC works", "active noise cancellation", "anti-noise", "destructive interference", "headphones explained", "sound waves", "tech explained"],
+  "beats": [
+    {"narration": "Your headphones beat a jet engine by making more noise, not less."},
+    {"narration": "Tiny microphones on each ear cup listen to the world around you, all the time."},
+    {"narration": "A chip copies that sound wave and flips it upside down, 180° out of step."},
+    {"narration": "When the two waves meet, every peak lands on a trough, and they cancel out."},
+    {"narration": "It works best on low, steady sounds: engine hum, air conditioning, train rumble."},
+    {"narration": "Voices and sudden clatter change too fast, so the ear cups' seal has to block them instead."},
+    {"narration": "And the idea is old. Paul Lueg patented it back in 1936."},
+    {"narration": "Some people say strong noise cancelling feels like pressure in their ears. So is perfect quiet worth that strange feeling?"}
+  ],
+  "outro_question": "Is perfect quiet worth that strange feeling?",
+  "outro_options": ["Worth it", "Too weird"]
+}
